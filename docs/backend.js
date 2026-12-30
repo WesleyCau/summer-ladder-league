@@ -17,7 +17,7 @@ const Backends = (() => {
 
   /* ---------------- this browser only ---------------- */
   function local(onState) {
-    const KEY = "ladder-league-state";
+    const KEY = "summer-league-state";
     const load = () => { try { return Ladder.normalize(JSON.parse(localStorage.getItem(KEY) || "null")); } catch (e) { return Ladder.emptyState(); } };
     let state = load();
     const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { /* storage unavailable: keep going in memory */ } };

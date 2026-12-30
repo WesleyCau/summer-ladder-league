@@ -9,7 +9,7 @@ window.LADDER_CONFIG = {
   club: {
     /* pictures on the front page (files in docs/img): the courts photo, the league logo, the map of how to get in */
     photo: { src: "img/courts.webp", alt: "Doubles games under lights on the outdoor pickleball courts at night", w: 2000, h: 1506 },
-    logo: { src: "img/league.png", alt: "Adelaide Pickleball Ladder League" },
+    logo: { src: "img/league.png", alt: "Adelaide Pickleball Club Summer Ladder League" },
     map: { src: "img/find-us.webp", alt: "Aerial map of the Mile End Sports Complex: vehicle entries marked with blue arrows, the players' way in to the courts with an orange arrow, the pickleball courts in a yellow box", w: 2000, h: 1414,
       title: "Find us", place: "Mile End Sports Complex · outdoor pickleball courts",
       key: [["blue", "Vehicle entry", "The blue arrows on the map."], ["orange", "Courts player entry", "Walk in at the orange arrow."], ["yellow", "Pickleball courts", "The yellow box."]] },
@@ -26,13 +26,8 @@ window.LADDER_CONFIG = {
     ],
     source: ["club's own story in the Pickleball Australia club spotlight, April 2026", "https://www.pickleballaus.org/club-spotlight-adelaide-pickleball-club"],
   },
-  firebase: {
-    apiKey: "AIzaSyBPd9hXvfXTefF2Q5Nv0rYctobTCcQfkV4",
-    authDomain: "ladder-league-7c5db.firebaseapp.com",
-    databaseURL: "https://ladder-league-7c5db-default-rtdb.asia-southeast1.firebasedatabase.app",
-    projectId: "ladder-league-7c5db",
-    storageBucket: "ladder-league-7c5db.firebasestorage.app",
-    messagingSenderId: "404673449762",
-    appId: "1:404673449762:web:7f0a9bce839273963e5f7b",
-  },
+  /* The Summer Ladder League's own Firebase project goes here (its own database, apart from the other league's).
+     null: the site runs in single-device mode (data stays in each browser) until the project's details are pasted in:
+     firebase: { apiKey: "...", authDomain: "...", databaseURL: "...", projectId: "...", storageBucket: "...", messagingSenderId: "...", appId: "..." }, */
+  firebase: null,
 };

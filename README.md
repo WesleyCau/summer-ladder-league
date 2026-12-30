@@ -1,4 +1,8 @@
-# Ladder League Manager
+# Summer Ladder League
+
+The Adelaide Pickleball Club Summer Ladder League: a separate league from the main Ladder League (its own site, its own database, its own league code), running the same manager.
+
+Site: <https://wesleycau.github.io/summer-ladder-league/>
 
 Runs a doubles pickleball ladder league: roster, weekly pools set by rating, courtside score entry with large buttons, and standings.
 

@@ -51,7 +51,7 @@ function shortNames(players) {
 }
 function setOnline(on) { if (app.online !== on) { app.online = on; render(); } }
 /* ---------- the league code and "who am I", remembered on this device ---------- */
-const CODE_KEY = "ladder-code", ORG_KEY = "ladder-org", ME_KEY = "ladder-me";
+const CODE_KEY = "summer-code", ORG_KEY = "summer-org", ME_KEY = "summer-me";
 const keep = {
   get: k => { try { return localStorage.getItem(k) || ""; } catch (e) { return ""; } },
   set: (k, v) => { try { if (v) localStorage.setItem(k, v); else localStorage.removeItem(k); } catch (e) { /* private window: it lasts until the page closes */ } },
@@ -110,7 +110,7 @@ async function once(key, fn) {
 }
 
 /* ---------- backups on this device ---------- */
-const BACKUPS = "ladder-backups", WHY = { "session.close": "before finishing a session", "session.reopen": "before reopening a session", "session.reset": "before resetting a session", "session.delete": "before deleting a session", correction: "before correcting a finished session", import: "before loading a league file", restore: "before restoring a backup" };
+const BACKUPS = "summer-backups", WHY = { "session.close": "before finishing a session", "session.reopen": "before reopening a session", "session.reset": "before resetting a session", "session.delete": "before deleting a session", correction: "before correcting a finished session", import: "before loading a league file", restore: "before restoring a backup" };
 function backups() { try { return JSON.parse(localStorage.getItem(BACKUPS) || "[]"); } catch (e) { return []; } }
 function backupLocal(why) {
   try { localStorage.setItem(BACKUPS, JSON.stringify([{ at: Date.now(), why, state: app.st }].concat(backups()).slice(0, 5))); } catch (e) { /* storage full or blocked: carry on */ }

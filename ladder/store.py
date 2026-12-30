@@ -17,7 +17,7 @@ class ActionError(Exception):
         self.code, self.message, self.extra = code, message, extra
 
 
-def empty_state(name="Doubles Ladder League"):
+def empty_state(name="Summer Ladder League"):
     return dict(version=1, seq=dict(p=0, s=0, g=0),
                 league=dict(name=name, seeds=DEFAULT_SEEDS[:], poolSize=8, pointsToWin=11),
                 players={}, sessions=[], ratings=dict(current={}, sessions={}, games={}, totals={}))
