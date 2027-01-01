@@ -26,8 +26,14 @@ window.LADDER_CONFIG = {
     ],
     source: ["club's own story in the Pickleball Australia club spotlight, April 2026", "https://www.pickleballaus.org/club-spotlight-adelaide-pickleball-club"],
   },
-  /* The Summer Ladder League's own Firebase project goes here (its own database, apart from the other league's).
-     null: the site runs in single-device mode (data stays in each browser) until the project's details are pasted in:
-     firebase: { apiKey: "...", authDomain: "...", databaseURL: "...", projectId: "...", storageBucket: "...", messagingSenderId: "...", appId: "..." }, */
-  firebase: null,
+  /* The Summer Ladder League's own Firebase project: its own database, apart from the other league's. */
+  firebase: {
+    apiKey: "AIzaSyALuIm7o2ZFGt9qY21xyseNe50b28jKI1g",
+    authDomain: "summer-ladder-league.firebaseapp.com",
+    databaseURL: "https://summer-ladder-league-default-rtdb.asia-southeast1.firebasedatabase.app",
+    projectId: "summer-ladder-league",
+    storageBucket: "summer-ladder-league.firebasestorage.app",
+    messagingSenderId: "623985495513",
+    appId: "1:623985495513:web:f0a8ae1e898592135e5dc8",
+  },
 };
